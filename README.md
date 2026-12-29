@@ -1,15 +1,21 @@
 # Vancouver Renewable Energy Assessment
 
-I completed this residential energy assessment as an individual ePortfolio for UBC ATSC 313, Renewable Energy Meteorology. I compared rooftop solar, a small wind turbine, and rainwater micro-hydro for a hypothetical home in Vancouver’s Sunset neighbourhood.
+I completed this individual ePortfolio for UBC ATSC 313, Renewable Energy Meteorology. I asked which renewable electricity option would make sense for a hypothetical home in Vancouver’s Sunset neighbourhood. I estimated energy output using regional precipitation normals, wind and solar resource data, and explicit assumptions about each system and the site.
 
-## What I contributed
+![Annual renewable electricity estimates from the ePortfolio on a logarithmic scale](figures/08_annual_energy_comparison_matplotlib.png)
 
-I screened the options using solar and wind resource maps and regional climate observations. I compared the options on annual electricity generation and explained which assumptions I would verify at a real property. For solar, I would check roof shading and condition first. For wind, I would look for measurements at turbine height. For rainwater micro-hydro, the available vertical drop and amount of water collected were important constraints.
+## What I did
 
-My takeaway was that a strong local weather resource does not automatically translate into a practical household electricity source. Comparing technologies meant looking at both the resource and the site where the equipment would operate.
+- Used Vancouver International Airport climate normals to estimate the rainwater a 100 m² roof could collect and the electricity it could generate with 5 m of head.
+- Applied a cubic wind-power calculation using the Global Wind Atlas estimate at 10 m and published specifications for the Primus AIR 40 turbine. I discussed why the result is a screening estimate.
+- Used the Global Solar Atlas specific yield for a nominal 4 kW rooftop array. I estimated annual generation, energy value, and simple payback under the course assumptions.
 
-## Course and sources
+The annual estimates in the written assessment are **0.632 kWh** from rainwater micro-hydro, **35.4 kWh** from the simplified wind scenario, and **4,896 kWh** from rooftop solar. I recommended assessing roof suitability and shading first. The payback estimate depends on the study’s rate, installed cost, and assumed rebate.
 
-This is a post-course summary of my individual work. UBC ATSC 313 provided the ePortfolio framework. My resource references included the Global Solar Atlas, Global Wind Atlas, and Environment and Climate Change Canada climate normals. The submitted ePortfolio and course files are outside this repository.
+## Read the assessment
 
-[Read my portfolio case study](https://kaziadithossain.com/projects/renewable-energy-assessment) · [ATSC 313’s ePortfolio overview](https://www.eoas.ubc.ca/courses/atsc313/home/eportfolio.html)
+[Full ePortfolio](Assessment.md) preserves the five Canvas pages in reading order, including their four tables, calculations, references, and eight figures with the original captions and credits. [Post-course verification notes](NOTES.md) record arithmetic checks and source access details. The Canvas export contains the finished charts and photographs.
+
+UBC ATSC 313 provided the [ePortfolio assignment framework](https://www.eoas.ubc.ca/courses/atsc313/home/eportfolio.html). The assessment and figure captions identify external references, including Environment and Climate Change Canada, Global Wind Atlas, Global Solar Atlas, WeatherSpark, and BC Hydro.
+
+[Read the website case study](https://kaziadithossain.com/projects/renewable-energy-assessment)
